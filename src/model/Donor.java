@@ -36,7 +36,7 @@ public class Donor {
     public String getNotes() { return notes; }
 
     //Validation for a donor to be eligible to donate blood at least 3 months must have passed since their last donation
-    public boolean isEligibleToDonate() {
+    public boolean isEligible() {
         if (lastDonation == null) {
             return true; // Never donated before, eligible
         }
